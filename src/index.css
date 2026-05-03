@@ -1,0 +1,30 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;700&family=Outfit:wght@400;600;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --font-display: "Outfit", sans-serif;
+  
+  --color-dj-bg: #0A0A0B;
+  --color-dj-card: #151518;
+  --color-dj-accent: #00FF9D;
+  --color-dj-accent-hover: #00E68E;
+  --color-dj-border: #2A2A2E;
+  --color-dj-text-dim: #8E8E93;
+}
+
+@layer base {
+  body {
+    @apply bg-dj-bg text-white font-sans antialiased;
+  }
+}
+
+.lcd-glow {
+  text-shadow: 0 0 20px rgba(0, 255, 157, 0.3);
+}
+
+.glass-panel {
+  @apply bg-dj-card border border-dj-border rounded-2xl overflow-hidden;
+}
+

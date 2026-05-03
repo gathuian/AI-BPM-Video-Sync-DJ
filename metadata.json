@@ -1,0 +1,7 @@
+{
+  "name": "AI BPM-Video Sync DJ",
+  "description": "An AI-powered tool for DJs to sync video playback speed with track BPM and get harmonic mixing suggestions.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
